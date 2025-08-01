@@ -1,0 +1,126 @@
+:root {
+      --miel-clara: #f4d03f;   /* Fondo principal */
+      --miel-oscura: #b8950d; /* Gotas de miel */
+      --verde-bosque: #1e4620; /* Bosque del sur de Chile */
+      --verde-medio: #388e3c; /* Detalles del bosque */
+      --blanco-floral: #fff3b0; /* Flor del Ulmo */
+      --cafe-tierra: #4e342e; /* Texto y detalles */
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: var(--blanco-floral);
+      color: var(--cafe-tierra);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--miel-clara);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    header img {
+      height: 80px;
+    }
+
+    header nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: var(--cafe-tierra);
+      font-weight: 600;
+      transition: color 0.2s ease-in-out;
+    }
+
+    header nav a:hover {
+      color: var(--verde-bosque);
+    }
+
+    .hero {
+      background: linear-gradient(rgba(30, 70, 32, 0.7), rgba(30, 70, 32, 0.7)), url("forest.jpg") center/cover no-repeat;
+      color: var(--blanco-floral);
+      text-align: center;
+      padding: 6rem 2rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+    }
+
+    .hero p {
+      font-size: 1.25rem;
+      max-width: 700px;
+      margin: 0 auto 2rem auto;
+    }
+
+    .cta-button {
+      background-color: var(--miel-clara);
+      color: var(--cafe-tierra);
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1.1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.2s ease-in-out;
+    }
+
+    .cta-button:hover {
+      background-color: var(--miel-oscura);
+    }
+
+    .section {
+      padding: 4rem 2rem;
+    }
+
+    .section:nth-child(even) {
+      background-color: var(--miel-clara);
+    }
+
+    .section h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: var(--verde-bosque);
+    }
+
+    .section p {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    .product-card {
+      background-color: var(--blanco-floral);
+      border: 2px solid var(--miel-oscura);
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      max-width: 380px;
+      margin: 0 auto;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      background-color: var(--verde-bosque);
+      color: var(--blanco-floral);
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    footer a {
+      color: var(--miel-clara);
+      text-decoration: none;
+      font-weight: 600;
+    }
